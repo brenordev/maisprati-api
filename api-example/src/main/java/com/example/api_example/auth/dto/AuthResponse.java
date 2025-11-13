@@ -1,0 +1,27 @@
+package com.example.api_example.auth.dto;
+
+public class AuthResponse {
+    private String token;
+    private String tokenType = "Bearer";
+
+    public AuthResponse() {}
+    public AuthResponse(String token) {
+        this.token = token;
+    }
+
+    public void setToken(String token) {
+        this.token = token;
+    }
+
+    public void setTokenType(String tokenType) {
+        this.tokenType = tokenType;
+    }
+
+    public String getToken() {
+        return token;
+    }
+
+    public String getTokenType() {
+        return tokenType;
+    }
+}
